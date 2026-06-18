@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Net Salary Calculator</title>
+</head>
+<body>
+
+    <h2>Net Salary Calculator</h2>
+
+    Basic Salary:
+    <input type="number" id="basic">
+    <br><br>
+
+    HRA:
+    <input type="number" id="hra">
+    <br><br>
+
+    DA:
+    <input type="number" id="da">
+    <br><br>
+
+    PF:
+    <input type="number" id="pf">
+    <br><br>
+
+    <button onclick="calculateSalary()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculateSalary()
+        {
+            let basic = Number(document.getElementById("basic").value);
+            let hra = Number(document.getElementById("hra").value);
+            let da = Number(document.getElementById("da").value);
+            let pf = Number(document.getElementById("pf").value);
+
+            let netSalary = basic + hra + da - pf;
+
+            document.getElementById("result").innerHTML =
+            "Net Salary = ₹" + netSalary;
+        }
+    </script>
+
+</body>
+</html>

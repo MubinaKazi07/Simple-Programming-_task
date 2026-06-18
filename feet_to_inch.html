@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feet to Inch Converter</title>
+</head>
+<body>
+
+    <h2>Feet to Inch Converter</h2>
+
+    Enter Feet:
+    <input type="number" id="feet"><br><br>
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function convert()
+        {
+            let feet = Number(document.getElementById("feet").value);
+
+            let inch = feet * 12;
+
+            document.getElementById("result").innerHTML =
+            "Inches = " + inch;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dollar to Rupees Converter</title>
+</head>
+<body>
+
+    <h2>Dollar to Rupees Converter</h2>
+    <h3>One Dollar [$] = 95 indian rupee</h3>
+
+    Enter Dollar:
+    <input type="number" id="dollar"><br><br>
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function convert()
+        {
+            let dollar = Number(document.getElementById("dollar").value);
+
+            let rupees = dollar * 95; // Example Rate
+
+            document.getElementById("result").innerHTML =
+            "Rupees = ₹" + rupees;
+        }
+    </script>
+
+</body>
+</html>

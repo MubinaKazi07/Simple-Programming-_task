@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Byte to Bit Converter</title>
+</head>
+<body>
+
+    <h2>Byte to Bit Converter</h2>
+
+    Enter Bytes:
+    <input type="number" id="byte"><br><br>
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function convert()
+        {
+            let byte = Number(document.getElementById("byte").value);
+
+            let bit = byte * 8;
+
+            document.getElementById("result").innerHTML =
+            "Bits = " + bit;
+        }
+    </script>
+
+</body>
+</html>

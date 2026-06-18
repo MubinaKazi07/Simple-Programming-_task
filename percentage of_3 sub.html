@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Total and Percentage Calculator</title>
+</head>
+<body>
+
+    <h2>Total and Percentage of 3 Subjects</h2>
+
+    Subject 1:
+    <input type="number" id="s1"><br><br>
+
+    Subject 2:
+    <input type="number" id="s2"><br><br>
+
+    Subject 3:
+    <input type="number" id="s3"><br><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculate()
+        {
+            let s1 = Number(document.getElementById("s1").value);
+            let s2 = Number(document.getElementById("s2").value);
+            let s3 = Number(document.getElementById("s3").value);
+
+            let total = s1 + s2 + s3;
+            let percentage = total / 3;
+
+            document.getElementById("result").innerHTML =
+                "Total Marks = " + total +
+                "<br>Percentage = " + percentage + "%";
+        }
+    </script>
+
+</body>
+</html>
